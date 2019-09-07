@@ -4,7 +4,6 @@
 
 # Variables
 These are variables which are used for a specific purpose.
-
 ***(WIP)***
 
 # Main functions

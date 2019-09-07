@@ -40,4 +40,4 @@ These kinds of functions are either undocumented, difficult to read, or too comp
 
 # Terminated Functions
 These functions were either deemed inefficient, ineffective, or redundant.
-- `skit()` this was a strange function which had something to do with football (or baseball). It predated the formation of Makerspace Club and it's purpose is entirely unknown. The comments were kind of strange too and it was honestly confusing as to why it was even written in the first place (maybe to advertise basketball?).
+- `skit()` this was a strange function which had something to do with football (or baseball). It predated the formation of Makerspace Club and its purpose is entirely unknown. The comments were kind of strange too and it was honestly confusing as to why it was even written in the first place (maybe to advertise basketball?).

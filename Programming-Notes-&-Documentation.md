@@ -40,4 +40,18 @@ These kinds of functions are either undocumented, difficult to read, or too comp
 
 # Terminated Functions
 These functions were either deemed inefficient, ineffective, or redundant.
-- `skit()` this was a strange function which had something to do with football (or baseball). It predated the formation of Makerspace Club and its purpose is entirely unknown. The comments were kind of strange too and it was honestly confusing as to why it was even written in the first place (maybe to advertise basketball?).
+
+## Pre-Makerspace (Historical)
+- `s()` this was a short function which was used to replace `time.sleep(0.5)` but now we can type `sleep(num)` without the `time` part because that function was imported from that module.
+
+- `skit()` this was a strange function which had something to do with football (or baseball). It predated the formation of Makerspace Club and its purpose is entirely unknown. The comments were kind of strange too and it was honestly confusing as to why it was even written in the first place (maybe to advertise basketball?). After browsing through the pre-Makerspace code, it turns out this skit was actually meant to be... well, a skit. A human would rememeber lines and Jak would respond according to some kind of script. It was probably meant for a video or party trick.
+
+- `talkToStudent()` reviewing the pre-Makerspace code, this function was apparently supposed to help get students back to work. At some point, it was used as an alternative to `introduce()` during Kaitelin's lead development of Jak.
+
+- `talkToKaitelin()` this was a simple function (probably programmed by Kaitelin) which didn't do much. It was probably useful at some point.
+
+- `set_servo_pulse()` this function was found in an early Python script but didn't end up in the recent iterations of Jak's code. The function was apparently a helper function to `to make setting a servo pulse width simpler`... Whatever that means...
+
+- `say(text)` apparently this function wasn't new. It appeared in the early Python scripts of Jak's programming but for whatever reason it didn't appear in later renditions of the Python scripts. `word(something)` was also a function that existed at the same time but seeing as there was no documentation (comments) for it (and how I don't understand its code) it was worth mentioning here.
+
+- `talk(str)` I could not find any function like this defined so I assumed it was once a function but was removed for some reason, or was a function that came from a module that we used. I only found one instance of it being used and I didn't know how it was different to `say(text)` or any functions similar to it. There is also another similar case like this with `espeak()`.

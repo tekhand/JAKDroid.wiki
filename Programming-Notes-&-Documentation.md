@@ -6,5 +6,5 @@ These functions are basic and can be understood without a technical understandin
 #### Eye Movement
 ***(WIP)***   
 #### Utilities  
-* `speak(string)` Call this function and replace `string` with anything you want Jak to say. Be sure to encase your string in some kind of quotation marks. The lines are read phonetically and does not support special characters such as `!` or `'`.  
-example: `speak("Hello. My name is Jak") # will make Jak say "My name is Jak"` 
+* `say(string)` Call this function and replace `string` with anything you want Jak to say. Be sure to encase your string in some kind of quotation marks. The lines are read phonetically and does not support special characters such as `!` or `'`.  
+example: `say("Hello. My name is Jak") # will make Jak say "My name is Jak"` 

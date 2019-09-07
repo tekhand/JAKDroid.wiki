@@ -21,7 +21,7 @@ These functions are basic and "raw". You can think of them as building blocks wh
 ***(WIP)***   
 
 #### Utilities  
-* `say(string)` call this function and replace `string` with anything you want Jak to say. Be sure to encase your string in some kind of quotation marks. The lines are read phonetically and does not support special characters such as `!` or `'`.
+* `say(string)` call this function and replace `string` with anything you want Jak to say. Be sure to encase your `string` in some kind of quotation marks. The lines are read phonetically and does not support special characters such as `/` or `'`.
 example: `say("Hello. My name is Jak") # will make Jak say "Hello. My name is Jak"` 
 
 ---

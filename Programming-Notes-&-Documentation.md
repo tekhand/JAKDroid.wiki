@@ -12,7 +12,7 @@ These are variables which are used for a specific purpose.
 ---
 
 # Main functions
-These functions are basic and "raw". You can think of them as building blocks which help make more complex operations a lot easier. These functions can be understood without a technical understanding of how python or programming works. You shouldn't have much trouble understanding this, even if you are a beginner. Note that all comments  (code which is not compiled or interpreted by the compiler) in Python are in `#`.
+These functions are basic and "raw". You can think of them as building blocks which help make more complex operations a lot easier. These functions can be understood without a technical understanding of how Python or programming works. You shouldn't have much trouble understanding this, even if you are a beginner. Note that all comments  (code which is not compiled or interpreted by the compiler) in Python are in `#`.
 
 #### Head Movement
 ***(WIP)***

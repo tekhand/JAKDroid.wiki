@@ -31,7 +31,7 @@ These kinds of functions are either undocumented, difficult to read, or too comp
 # Terminated Functions
 These functions were either deemed inefficient, ineffective, or redundant.
 
-## Pre-Makerspace (Historical)
+### Pre-Makerspace (Historical)
 - `s()` this was a short function which was used to replace `time.sleep(0.5)` but now we can type `sleep(num)` without the `time` part because that function was imported from that module.
 
 - `skit()` this was a strange function which had something to do with football (or baseball). It predated the formation of Makerspace Club and its purpose is entirely unknown. The comments were kind of strange too and it was honestly confusing as to why it was even written in the first place (maybe to advertise basketball?). After browsing through the pre-Makerspace code, it turns out this skit was actually meant to be... well, a skit. A human would rememeber lines and Jak would respond according to some kind of script. It was probably meant for a video or party trick.

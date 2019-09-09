@@ -3,21 +3,22 @@
 ***(WIP)***
 
 # Variables
-These are variables which are used for a specific purpose.
-***(WIP)***
+These are variables which are used for a specific purpose. You should not change these variables unless told otherwise.
+* `neckL`,`neckC`, `neckR` are values corresponding to horizontal head/neck positions. The values are 500 (left), 400 (center), and 300 (right).
 
 # Main functions
 These functions are basic and "raw". You can think of them as building blocks which help make more complex operations a lot easier. These functions can be understood without a technical knowledge or understanding of how Python or programming works. You shouldn't have much trouble if you use these, even if you are a beginner. Note that all comments (code which is not compiled or interpreted by the compiler) in Python begin with `#`.
 
 #### Head Movement
-***(WIP)***
+* `turnHead(start, end)` will cause the head to turn from starting position to ending position. You should use the `neck` values to make the head turn in the corresponding way.  
+`ex: turnHead(neckL, neckR); # Will make the head turn left to right`
 
 #### Eye Movement
 ***(WIP)***   
 
 #### Utilities  
-* `say(string)` call this function and replace `string` with anything you want Jak to say. Be sure to encase your `string` in some kind of quotation marks. The lines are read phonetically and does not support special characters such as `/` or `'`.
-example: `say("Hello. My name is Jak") # will make Jak say "Hello. My name is Jak"` 
+* `say(string)` call this function and replace `string` with anything you want Jak to say. Be sure to encase your `string` in some kind of quotation marks. The lines are read phonetically and does not support special characters such as `/` or `'`.  
+`example: say("Hello. My name is Jak") # Will make Jak say "Hello. My name is Jak"` 
 
 # Completed Functions
 These functions are completed and scripted functions that can be called to do a series of actions. For example, an exchange of dialogue might go under here.

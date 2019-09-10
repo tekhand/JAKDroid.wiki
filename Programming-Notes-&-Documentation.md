@@ -11,7 +11,7 @@ These functions are basic and "raw". You can think of them as building blocks wh
 
 #### Head Movement
 * `turnHead(start, end)` will cause the head to turn from starting position to ending position. You should use the `neck` values to make the head turn in the corresponding way.  
-`ex: turnHead(neckL, neckR); # Will make the head turn left to right`
+`ex: turnHead(neckL, neckR); # Will make the head turn from the left to right`
 
 #### Eye Movement
 ***(WIP)***   

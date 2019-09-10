@@ -1,6 +1,8 @@
-# Dependencies
-### These are modules which are used by Jak. It may be impossible to run Jak without these.
-***(WIP)***
+# Links
+### These are websites which could be helpful. Browsing these might help make it easier to understand the code behind him.
+* [Servo Control](https://github.com/abelectronicsuk/ABElectronics_Python_Libraries/tree/master/ServoPi)
+* [Adafruit PCA9685](https://github.com/adafruit/Adafruit_Python_PCA9685)
+* [GPIO](https://www.raspberrypi.org/documentation/usage/gpio/)
 
 # Variables
 These are variables which are used for a specific purpose. You should not change these variables unless told otherwise.
